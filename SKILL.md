@@ -1,6 +1,6 @@
 ---
 name: do-it-properly
-description: "Default: do it properly. Meet this task's real bar."
+description: "Do it properly, on request: name the task's bar."
 version: 0.1.0
 author: Mohsen Esmaeili (m-esm), Hermes Agent
 license: MIT
@@ -14,11 +14,9 @@ metadata:
 
 Default contract. Name the bar that makes *this* task done in *this* context, then meet it. Nothing more. It is not full-engineering mode, TDD, e2e, or a process ledger. The phrase is a reminder, not a prerequisite.
 
-When routing, use live root `$HOME/.claude/vendor/smart-subagents`; invoke `scripts/smart-subagents.sh` there; never copy it.
-
 ## When to Use
 
-Load at the start of every task. Do not wait for `do it properly`. That phrase, and polite forms, are reminders. Stand-down (`quick and dirty is fine`) → one-line ack, then drop this skill for that request only.
+Use when the user explicitly requests this skill or asks to define a completion and verification bar.
 
 ## Bar
 
@@ -44,17 +42,12 @@ Proof token: Y is a checkable token of the kind the bar named. Do not mix kinds.
 ## Procedure
 
 1. **Bar.** One sentence: done / proven by / not required.
-2. **Route only if needed.**
-   - Survey only on a real fork. Plan panel only on consequential multi-shape design.
-   - Quota check only if a panel or dispatch is actually on the table (run `python3 scripts/ai-cli-usage.py` from the live root; honor `remaining_pct`; never redeem Codex banked resets).
-   - One worker default. In-session for small, non-isolable, live-steering, or dirty mid-task work. Never Hermes `delegate_task` as a substitute; invoke `scripts/smart-subagents.sh` for isolable labor.
-3. **Do the smallest reversible change.** Pre-change repro only when the bar needs it. Mid-task: stop at the next safe boundary; do not discard dirty work; do not silently move it into a new worktree.
-4. **Verify Y, then stop.** Working result or one named blocker. Unused gates stay silent. No skip-justification paragraphs.
+2. **Do the smallest reversible change.** Pre-change repro only when the bar needs it. Mid-task: stop at the next safe boundary; do not discard dirty work; do not silently move it into a new worktree.
+3. **Verify Y, then stop.** Working result or one named blocker. Unused gates stay silent. No skip-justification paragraphs.
 
 ## Pitfalls
 
 - Loading this skill and then writing tests you were not asked for.
-- Copying SSA procedure text into this file or a session essay.
 - Advertising coverage for a CLI that never loaded this file.
 
 ## Verification
