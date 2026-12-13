@@ -12,7 +12,7 @@ metadata:
 
 # do-it-properly
 
-Default contract. Name the bar that makes *this* task done in *this* context, then meet it. Nothing more. It is not full-engineering mode, TDD, e2e, or a process ledger. The phrase is a reminder, not a prerequisite.
+Name the bar that makes *this* task done in *this* context, then meet it. Nothing more. It is not full-engineering mode, TDD, e2e, or a process ledger.
 
 ## When to Use
 
